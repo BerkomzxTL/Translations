@@ -1,10 +1,12 @@
-[TOC](../readme.md)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Prev](Section0054.md)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[TOC](../readme.md)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Prev](Section0054.md)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Next](Section0068.md)
 
 
 
-## Chapter 377: Magical☆BeryーExtra Edition: The Tentacle in the Cage
+## Chapter 365: Magical☆BeryーExtra Edition: The Tentacle in the Cage
 
-TN: Last side story (Alberan) was translated by LeweiXu, and can be read [here](https://github.com/LeweiXu/AMUHE/blob/main/translated_chapters/c365-376.md).
+TN: Last side story (Alberan) was translated by LeweiXu, and can be read [here for I-VI](https://github.com/LeweiXu/AMUHE/blob/main/translated_chapters/c361-370.md#chapter-365-alberan-i) and [here for the rest](https://github.com/LeweiXu/AMUHE/blob/main/translated_chapters/c371-378.md).
+
+Update 2026-10-06: The author removed the last side story mentioned above (Alberan) though you can still read it at the guy's repo. So, this is now chapter 365 (used to be 377)
 
 ---
 
@@ -657,4 +659,4 @@ It won't.
 
 
 ---
-[TOC](../readme.md)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Prev](Section0054.md)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[TOC](../readme.md)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Prev](Section0054.md)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Next](Section0068.md)

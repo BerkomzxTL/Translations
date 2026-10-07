@@ -133,6 +133,8 @@ I compiled chapters 1-363 here. I recommend reading at least 311-363 in the pdf 
 
 [Chapter 364: The Silhouette's Hammer](./chapters/Section0054.md)
 
-[Chapters 365-376: Alberan](https://github.com/LeweiXu/AMUHE/blob/main/translated_chapters/c365-376.md)
+[Chapter 365: Magical☆BeryーExtra Edition: The Tentacle in the Cage](./chapters/Section0067.md)
 
-[Chapter 377: Magical☆BeryーExtra Edition: The Tentacle in the Cage](./chapters/Section0067.md)
+[Chapter 366: Summer and the Sea, the Ojou-sama and the Servant](./chapters/Section0068.md)
+
+[Chapter 367: Within the Mountains, Gazing Upon the Moon](./chapters/Section0069.md)

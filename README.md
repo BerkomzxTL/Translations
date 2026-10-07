@@ -37,7 +37,7 @@ Feel free to leave suggestions. I get notifications on various platforms: github
 ## Titles
 - [A Dragon Girl's Journey Through A Post-Apocalyptic World](./A%20Dragon%20Girl's%20Journey%20Through%20A%20Post-Apocalyptic%20World/readme.md)
 - [A Maiden's Unwanted Heroic Epic](./A%20Maiden's%20Unwanted%20Heroic%20Epic/readme.md)
-  - Chapters 311-363
+  - Chapters 311-367
 - [Apotheosis of a Demon - A Monster Evolution Story](./Apotheosis%20of%20a%20Demon%20-%20A%20Monster%20Evolution%20Story/readme.md)
   - Additional side stories
 - [Demon Noble Girl \~Story of a Careless Demon\~](./Demon%20Noble%20Girl%20~Story%20of%20a%20Careless%20Demon~/readme.md)
