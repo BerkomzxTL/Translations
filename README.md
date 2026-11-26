@@ -24,6 +24,7 @@ Feel free to leave suggestions. I get notifications on various platforms: github
   - LN Volume 8 - [https://ouo.io/tL0Qwl](https://ouo.io/tL0Qwl)
   - LN Volume 9 - [https://ouo.io/MzXv2UM](https://ouo.io/MzXv2UM)
   - LN Volume 10 - [https://ouo.io/vToQSb](https://ouo.io/vToQSb)
+  - LN Volume 11 - [https://ouo.io/fp2y7v](https://ouo.io/fp2y7v)
 - Second Story Online: Aiming To Become The World’s Number 1. Ideal Witch
   - [https://ouo.io/MF5IfF](https://ouo.io/MF5IfF)
 - The Former Witch Reincarnates as a Village Girl

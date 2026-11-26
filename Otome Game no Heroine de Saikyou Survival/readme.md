@@ -28,6 +28,8 @@ LN Volume 9 - [https://ouo.io/Fy1wsbe](https://ouo.io/Fy1wsbe)
 
 LN Volume 10 - [https://ouo.io/vToQSb](https://ouo.io/vToQSb)
 
+LN Volume 11 - [https://ouo.io/fp2y7v](https://ouo.io/fp2y7v)
+
 [WN Afterstories (261+)](Afterstory/readme.md)
 
 
